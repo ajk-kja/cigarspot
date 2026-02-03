@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="cigarBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#C08552"/>
+      <stop offset="50%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#5D3A1A"/>
+    </linearGradient>
+    <linearGradient id="ash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D2691E"/>
+      <stop offset="30%" style="stop-color:#FF4500"/>
+      <stop offset="100%" style="stop-color:#808080"/>
+    </linearGradient>
+  </defs>
+  <!-- Cigar body -->
+  <rect x="20" y="35" width="55" height="30" rx="3" fill="url(#cigarBody)"/>
+  <!-- Band -->
+  <rect x="55" y="35" width="10" height="30" fill="#8B0000"/>
+  <rect x="56" y="37" width="8" height="26" fill="none" stroke="#DAA520" stroke-width="1"/>
+  <!-- Ash/ember tip -->
+  <rect x="75" y="35" width="12" height="30" rx="2" fill="url(#ash)"/>
+  <!-- Smoke wisps -->
+  <path d="M85 30 Q90 25, 88 18 Q86 12, 90 5" fill="none" stroke="#A0A0A0" stroke-width="2" opacity="0.5"/>
+  <path d="M88 32 Q95 28, 92 20 Q90 15, 95 8" fill="none" stroke="#B0B0B0" stroke-width="1.5" opacity="0.4"/>
+</svg>

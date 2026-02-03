@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  cigarspot:
+    build: .
+    container_name: cigarspot
+    restart: unless-stopped
+    ports:
+      - "8420:8000"
+    volumes:
+      - cigarspot-data:/data
+    environment:
+      - TZ=UTC
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+    networks:
+      - cigarspot-net
+      - localai_default
+
+volumes:
+  cigarspot-data:
+    name: cigarspot-data
+
+networks:
+  cigarspot-net:
+    name: cigarspot-net
+  localai_default:
+    external: true
