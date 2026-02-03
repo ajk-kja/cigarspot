@@ -95,6 +95,16 @@ cigarspot/
 - rows, cols (grid dimensions)
 - description
 
+## Production Deployment
+
+This app is deployed via the [public-gateway](https://github.com/ajk-kja/public-gateway) stack:
+
+- **URL:** https://cigarspot.ilgailu.com
+- **Stack:** `~/public-gateway` on VPS
+- **Routing:** Cloudflare → Caddy → nginx → cigarspot container
+
+The `docker-compose.yml` in this repo is for standalone/development use. For production, the app runs through the public-gateway stack with persistent data in a Docker volume.
+
 ## License
 
 MIT
